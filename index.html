@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cube Room</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="shortcut icon" href="images/logoicon.png" type="image/x-icon" />
+    <link rel="stylesheet" href="master.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="container nav-container">
+        <a class="logo" href="#">
+          <h3>Cube Room</h3>
+          <img src="images/logoicon.png" alt="Logo" />
+        </a>
+
+        <input type="checkbox" id="nav-check" />
+
+        <div class="nav-btn">
+          <label for="nav-check">
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+        </div>
+
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="cart.html">cart</a></li>
+          <li><a href="#footer">About</a></li>
+          <li><a href="#footer">Contact</a></li>
+
+          <li><a href="language.html">العربيه</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container hero-content">
+        <h1>Welcome to <span>Cube Room</span></h1>
+
+        <p>
+          Experience the future of modern living in perfectly crafted spaces.
+        </p>
+
+        <div class="hero-btns">
+          <a href="#products" class="btn-primary">Explore Now</a>
+          <a href="#" class="btn-secondary">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <!-- Tabs -->
+        <input type="radio" id="tab1" name="tabs" checked />
+        <input type="radio" id="tab2" name="tabs" />
+        <input type="radio" id="tab3" name="tabs" />
+        <input type="radio" id="tab4" name="tabs" />
+
+        <div id="products" class="tab-container">
+          <label class="tab-btn" for="tab1">ALL</label>
+          <label class="tab-btn" for="tab2">Original</label>
+          <label class="tab-btn" for="tab3">big cube</label>
+          <label class="tab-btn" for="tab4">Mirror</label>
+        </div>
+
+        <div class="tab-content" id="content1">
+          <div class="container">
+            <div class="card">
+              <img src="images/c3.webp" alt="" />
+              <h3>Magnetic Rubik's Cube</h3>
+              <p class="desc">its so fast</p>
+              <div class="cub2">
+                <p class="rating"><span>★</span>4.5</p>
+                <p class="price">$25</p>
+              </div>
+              <div class="cub1">
+                <button
+                  class="cart-btn"
+                  data-name="Magnetic Rubik's Cube"
+                  data-price="25"
+                >
+                  add to cart
+                </button>
+                <button class="heart">❤︎</button>
+              </div>
+            </div>
+            <div class="card">
+              <img src="images/c2.webp" alt="" />
+
+              <h3>Standard Rubik’s Cube</h3>
+
+              <p class="desc">its not fast and its not slow</p>
+
+              <div class="cub2">
+                <p class="rating"><span>★</span>4.5</p>
+                <p class="price">$15</p>
+              </div>
+
+              <div class="cub1">
+                <button
+                  class="cart-btn"
+                  data-name="Magnetic Rubik's Cube"
+                  data-price="25"
+                >
+                  add to cart
+                </button>
+                <button class="heart">❤︎</button>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="images/c1.webp" alt="" />
+
+              <h3>Speed Cube</h3>
+
+              <p class="desc">super fast cube for speed solving</p>
+
+              <div class="cub2">
+                <p class="rating"><span>★</span>4.9</p>
+                <p class="price">$30</p>
+              </div>
+
+              <div class="cub1">
+                <button
+                  class="cart-btn"
+                  data-name="Magnetic Rubik's Cube"
+                  data-price="25"
+                >
+                  add to cart
+                </button>
+                <button class="heart">❤︎</button>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="images/c4.webp" alt="" />
+
+              <h3>Mirror Cube</h3>
+
+              <p class="desc">hard and fun puzzle cube</p>
+
+              <div class="cub2">
+                <p class="rating"><span>★</span>4.7</p>
+                <p class="price">$20</p>
+              </div>
+
+              <div class="cub1">
+                <button
+                  class="cart-btn"
+                  data-name="Magnetic Rubik's Cube"
+                  data-price="25"
+                >
+                  add to cart
+                </button>
+                <button class="heart">❤︎</button>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="images/c5.jpeg" alt="" />
+
+              <h3>Standard Rubik’s Cube 2x2</h3>
+
+              <p class="desc">miduim fast</p>
+
+              <div class="cub2">
+                <p class="rating"><span>★</span>4.2</p>
+                <p class="price">$5</p>
+              </div>
+
+              <div class="cub1">
+             <button
+              class="cart-btn"
+              onclick="
+                addToCart('Midnight Liner', 95, 'images/pink16.webp', this)
+              "
+            >
+              Add to Cart
+            </button>
+                <button class="heart">❤︎</button>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="images/c8.jpeg" alt="" />
+
+              <h3>Mirror Cube 2x2</h3>
+
+              <p class="desc">so fast</p>
+
+              <div class="cub2">
+                <p class="rating"><span>★</span>4.2</p>
+                <p class="price">$4.6</p>
+              </div>
+
+              <div class="cub1">
+                <button
+                  class="cart-btn"
+                  data-name="Magnetic Rubik's Cube"
+                  data-price="25"
+                >
+                  add to cart
+                </button>
+
+                <button class="heart">❤︎</button>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="images/c10.webp" alt="" />
+
+              <h3>Mirror Cube 8x8</h3>
+
+              <p class="desc">miduim slwo</p>
+
+              <div class="cub2">
+                <p class="rating"><span>★</span>4.2</p>
+                <p class="price">$4.6</p>
+              </div>
+
+              <div class="cub1">
+                <button
+                  class="cart-btn"
+                  data-name="Magnetic Rubik's Cube"
+                  data-price="25"
+                >
+                  add to cart
+                </button>
+                <button class="heart">❤︎</button>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="images/c9.webp" alt="" />
+
+              <h3>Standard Rubik’s Cube 7x7</h3>
+
+              <p class="desc">miduim fast</p>
+
+              <div class="cub2">
+                <p class="rating"><span>★</span>4.2</p>
+                <p class="price">$55.6</p>
+              </div>
+
+              <div class="cub1">
+                <button
+                  class="cart-btn"
+                  data-name="Magnetic Rubik's Cube"
+                  data-price="25"
+                >
+                  add to cart
+                </button>
+                <button class="heart">❤︎</button>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="images/c13.jpeg" alt="" />
+
+              <h3>Standard Rubik’s Cube 1x1</h3>
+
+              <p class="desc">so fast</p>
+
+              <div class="cub2">
+                <p class="rating"><span>★</span>4.2</p>
+                <p class="price">$5.6</p>
+              </div>
+
+              <div class="cub1">
+                <button
+                  class="cart-btn"
+                  data-name="Magnetic Rubik's Cube"
+                  data-price="25"
+                >
+                  add to cart
+                </button>
+                <button class="heart">❤︎</button>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="images/c15.jpeg" alt="" />
+
+              <h3>Standard Rubik’s Cube 6x6</h3>
+
+              <p class="desc">miduim slow</p>
+
+              <div class="cub2">
+                <p class="rating"><span>★</span>4.2</p>
+                <p class="price">$55.6</p>
+              </div>
+
+              <div class="cub1">
+                <button
+                  class="cart-btn"
+                  data-name="Magnetic Rubik's Cube"
+                  data-price="25"
+                >
+                  add to cart
+                </button>
+                <button class="heart">❤︎</button>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="images/c17.jpeg" alt="" />
+
+              <h3>Standard pyfexs Cube</h3>
+
+              <p class="desc">soo fast</p>
+
+              <div class="cub2">
+                <p class="rating"><span>★</span>4.2</p>
+                <p class="price">$55.6</p>
+              </div>
+    <button
+                  class="cart-btn"
+                  data-name="Magnetic Rubik's Cube"
+                  data-price="25"
+                >
+                  add to cart
+                </button>
+              <div class="cub1">
+                <button class="heart">❤︎</button>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="images/c18.jpeg" alt="" />
+
+              <h3>Standard pyfexs cube</h3>
+
+              <p class="desc">miduim slow</p>
+
+              <div class="cub2">
+                <p class="rating"><span>★</span>4.2</p>
+                <p class="price">$55.6</p>
+              </div>
+
+              <div class="cub1">
+                <button
+                  class="cart-btn"
+                  data-name="Magnetic Rubik's Cube"
+                  data-price="25"
+                >
+                  add to cart
+                </button>
+                <button class="heart">❤︎</button>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="images/c16.jpeg" alt="" />
+
+              <h3>Standard pyfexs cube 3x3</h3>
+
+              <p class="desc">miduim slow</p>
+
+              <div class="cub2">
+                <p class="rating"><span>★</span>4.2</p>
+                <p class="price">$55.6</p>
+              </div>
+
+              <div class="cub1">
+                <button
+                  class="cart-btn"
+                  data-name="Magnetic Rubik's Cube"
+                  data-price="25"
+                >
+                  add to cart
+                </button>
+                <button class="heart">❤︎</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Content 2 -->
+        <div class="tab-content" id="content2">
+          <div class="container">
+            <div class="card">
+              <img src="images/c2.webp" alt="" />
+
+              <h3>Rubik's Cube</h3>
+
+              <p class="desc">its so slow</p>
+
+              <div class="cub2">
+                <p class="rating"><span>★</span>2.5</p>
+                <p class="price">$5</p>
+              </div>
+
+              <div class="cub1">
+                <button
+                  class="cart-btn"
+                  data-name="Magnetic Rubik's Cube"
+                  data-price="25"
+                >
+                  add to cart
+                </button>
+                <button class="heart">❤︎</button>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="images/c4.webp" alt="" />
+              <h3>Mirror Rubik’s cube</h3>
+              <p class="desc">fun and hard</p>
+              <div class="cub2">
+                <p class="rating"><span>★</span>2.5</p>
+                <p class="price">$5</p>
+                <div>
+                  <button
+                    class="cart-btn"
+                    data-name="Magnetic Rubik's Cube"
+                    data-price="25"
+                  >
+                    add to cart
+                  </button>
+                  <button class="heart">❤︎</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="images/c1.webp" alt="" />
+              <h3>speed cube</h3>
+              <p class="desc">super fast cube for speed solving</p>
+              <div class="cub2">
+                <p class="rating"><span>★</span>2.5</p>
+                <p class="price">$5</p>
+                <div>
+                  <button
+              class="cart-btn"
+              onclick="
+                addToCart('speed cube', 5, 'images/c1.webp', this)
+              "
+            >
+              Add to Cart
+            </button>
+                  <button class="heart">❤︎</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Content 3 -->
+        <div class="tab-content" id="content3">
+          <div class="container">
+            <div class="card">
+              <img src="images/c15.jpeg" alt="Standard pyfexs cube" />
+              <h3>Standard pyfexs cube</h3>
+              <p class="desc">medium slow</p>
+              <div class="cub2">
+                <p class="rating"><span>★</span>4.2</p>
+                <p class="price">$85.6</p>
+              </div>
+              <div class="cub1">
+         <button
+              class="cart-btn"
+              onclick="
+                addToCart('Standard pyfexs cube', 85, 'images/c15.jpeg', this)
+              "
+            >
+              Add to Cart
+            </button>
+                <button class="heart">❤︎</button>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="images/c12.jpeg" alt="Standard pyfexs cube" />
+              <h3>Standard 20x20 cube</h3>
+              <p class="desc">medium slow</p>
+              <div class="cub2">
+                <p class="rating"><span>★</span>4.2</p>
+                <p class="price">$55.6</p>
+              </div>
+              <div class="cub1">
+               <button
+              class="cart-btn"
+              onclick="
+                addToCart('Standard 20x20 cube', 55, 'images/c12.jpeg', this)
+              "
+            >
+              Add to Cart
+            </button>
+                <button class="heart">❤︎</button>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="images/c11.jpeg" alt="Large 6x6 Cube" />
+              <h3>Large 11x11 Master Cube</h3>
+              <p class="desc">smooth fast</p>
+              <div class="cub2">
+                <p class="rating"><span>★</span>4.7</p>
+                <p class="price">$75.0</p>
+              </div>
+              <div class="cub1">
+                <button
+              class="cart-btn"
+              onclick="
+                addToCart('Midnight Liner', 95, 'images/pink16.webp', this)
+              "
+            >
+              Add to Cart
+            </button>
+                <button class="heart">❤︎</button>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="images/c14.webp" alt="Giant 7x7 Cube" />
+              <h3>Giant 7x7 Pro Cube</h3>
+              <p class="desc">heavy stable</p>
+              <div class="cub2">
+                <p class="rating"><span>★</span>4.9</p>
+                <p class="price">$99.9</p>
+              </div>
+              <div class="cub1">
+               <button
+              class="cart-btn"
+              onclick="
+                addToCart('Giant 7x7 Pro Cube', 99, 'images/c14.webp', this)
+              "
+            >
+              Add to Cart
+            </button>
+                <button class="heart">❤︎</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-content" id="content4">
+          <div class="contianer">
+            <div class="card">
+              <img src="images/c4.webp" alt="" />
+              <h3>Mirror Rubik’s cube</h3>
+              <p class="desc">fun and hard</p>
+              <div class="cub2">
+                <p class="rating"><span>★</span>2.5</p>
+                <p class="price">$5</p>
+                <div>
+                    <button
+              class="cart-btn"
+              onclick="
+                addToCart('Mirror Rubik’s cube', $5, 'images/c4.webp', this)
+              "
+            >
+              Add to Cart
+            </button>
+                  <button class="heart">❤︎</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer id="footer" class="footer-section">
+      <div class="footer-container">
+        <div class="footer-about">
+          <h2 class="footer-logo">Cube <span>Room</span></h2>
+
+          <p class="footer-desc">
+            The number one store specialized in providing the best and fastest
+            professional Rubik’s Cubes and puzzle games for all skill levels,
+            from beginners to professionals.
+          </p>
+
+          <div class="social-icons">
+            <a href="#" class="social-icon"></a>
+            <a href="#" class="social-icon">📸</a>
+            <a href="#" class="social-icon">🎥</a>
+            <a href="#" class="social-icon">🐦</a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">Professional Cubes</a></li>
+            <li><a href="#">Discounts</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h3>Support & Help</h3>
+
+          <ul>
+            <li><a href="#">Shipping Methods</a></li>
+            <li><a href="#">Return Policy</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-newsletter">
+          <h3>Subscribe to Our Newsletter</h3>
+
+          <p>
+            Enter your email to receive the latest offers and exclusive new
+            cubes.
+          </p>
+
+          <form class="newsletter-form">
+            <input type="email" placeholder="Rating websit" required />
+
+            <button class="openModalBtn" onclick="openPopup()" type="button">
+              Subscribe Now
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          &copy; 2026 All Rights Reserved for
+          <span><a href="#">cube room</a></span
+          >. Developed with love 💻
+        </p>
+      </div>
+    </footer>
+    <div class="popup-overlay" id="popup">
+      <div class="popup-box">
+        <h1>Thank You For Rating Our Website</h1>
+
+        <p>
+          We truly appreciate your feedback and support. Your rating helps us
+          improve Cube Room and create a better experience for every cube lover
+          around the world. Keep cubing and enjoy your journey with us!
+        </p>
+
+        <button onclick="closePopup()">Close</button>
+      </div>
+    </div>
+
+
+<script>
+  function openPopup() {
+    document.getElementById("popup").classList.add("show");
+  }
+
+  function closePopup() {
+    document.getElementById("popup").classList.remove("show");
+  }
+
+  let cart =
+    JSON.parse(localStorage.getItem("cart")) || [];
+
+  const addToCartButtons =
+    document.querySelectorAll(".cart-btn");
+
+  addToCartButtons.forEach((button) => {
+    button.addEventListener("click", (e) => {
+      const card = e.target.closest(".card");
+
+      const productName =
+        card.querySelector("h3").textContent;
+
+      const productPriceText =
+        card.querySelector(".price").textContent;
+
+      const productPrice = parseFloat(
+        productPriceText.replace("$", "")
+      );
+
+      const productImage =
+        card.querySelector("img").src;
+
+      // check if product already exists
+      const existingProduct = cart.find(
+        (item) => item.name === productName
+      );
+
+      if (existingProduct) {
+        existingProduct.quantity += 1;
+      } else {
+        const product = {
+          name: productName,
+          price: productPrice,
+          image: productImage,
+          quantity: 1,
+        };
+
+        cart.push(product);
+      }
+
+      // SAVE TO LOCAL STORAGE
+      localStorage.setItem(
+        "cart",
+        JSON.stringify(cart)
+      );
+
+      button.textContent = "Added ✓";
+
+      button.style.backgroundColor = "#28a745";
+
+      button.style.color = "white";
+
+      button.style.pointerEvents = "none";
+
+      setTimeout(() => {
+        button.textContent = "add to cart";
+
+        button.style.backgroundColor = "";
+
+        button.style.color = "";
+
+        button.style.pointerEvents = "auto";
+      }, 2000);
+
+      updateCartNav();
+
+      console.log(cart);
+    });
+  });
+
+  function updateCartNav() {
+    const cartLink = document.querySelector(
+      '.nav-links a[href="cart.html"]'
+    );
+
+    const totalItems = cart.reduce(
+      (sum, item) => sum + item.quantity,
+      0
+    );
+
+    cartLink.innerHTML = `
+      cart
+      <span style="
+        background:red;
+        color:white;
+        border-radius:50%;
+        padding:2px 6px;
+        font-size:12px;
+      ">
+        ${totalItems}
+      </span>
+    `;
+  }
+
+  updateCartNav();
+</script>
+  
+  </body>
+</html>
